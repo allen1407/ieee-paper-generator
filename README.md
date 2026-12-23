@@ -83,6 +83,10 @@ skills/ieee-paper/
 
 Found a problem? [Open an issue](https://github.com/allen1407/ieee-paper-generator/issues). If it saved you time, a star helps others find it.
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 Made by [Allen Peter](https://github.com/allen1407). This is an independent project, not affiliated with or endorsed by IEEE.
