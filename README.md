@@ -10,6 +10,16 @@ make a paper from this repo
 
 It asks one question (Word, PDF or LaTeX?) and does the rest.
 
+## Example
+
+[![Three pages of a sample IEEE paper made by the skill](examples/preview.png)](examples/fraud-detection-paper.pdf)
+
+**[Read the full 5-page sample (PDF)](examples/fraud-detection-paper.pdf)**
+
+The prompt was `make a paper from this repo`. The repo held two Python scripts, the data and saved predictions, with no README and no written results. The skill scored the predictions, ran the missing experiments and wrote the paper in about 27 minutes. All 25 references were verified and all 156 checked numbers were traced to files.
+
+It is an unedited AI draft that no human author has verified. Afterwards, the author block and acknowledgment were changed to label it as a sample, and it was rebuilt with LaTeX.
+
 ## What you get
 
 | | |
