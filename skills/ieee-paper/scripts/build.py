@@ -14,7 +14,7 @@ import zipfile
 from html import escape
 
 import mathconv
-from paperlib import Paper, PaperError, ieee_ref, image_size, inline, smart
+from paperlib import Paper, PaperError, ieee_ref, image_size, inline, minus, smart
 
 COL, FULL = 3.5, 7.25  # inches
 
@@ -75,8 +75,8 @@ h2 { font-size: 10pt; font-weight: normal; font-variant: small-caps; text-align:
 h3 { font-size: 10pt; font-weight: normal; font-style: italic; text-align: left; margin: 6pt 0 3pt; break-after: avoid; }
 h4 { font-size: 10pt; font-weight: normal; font-style: italic; margin: 4pt 0 2pt 0.14in; break-after: avoid; }
 ul, ol { margin: 3pt 0; padding-left: 0.25in; }
-.eq { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; margin: 5pt 0; break-inside: avoid; }
-.eq .n { text-align: right; }
+.eq { display: flex; flex-wrap: wrap; align-items: center; margin: 5pt 0; break-inside: avoid; }
+.eq .l { flex: 1 1 0; } .eq math { flex: 0 0 auto; } .eq .n { flex: 1 0 2em; text-align: right; }
 math { font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "STIXGeneral", "Times New Roman", math; }
 figure { margin: 8pt 0; break-inside: avoid; text-align: center; }
 figure img { max-width: 100%; }
@@ -124,7 +124,7 @@ def to_html(p):
             g = "ol" if x["ordered"] else "ul"
             o.append("<%s>%s</%s>" % (g, "".join("<li>%s</li>" % I(i) for i in x["items"]), g))
         elif t == "eq":
-            o.append("<div class=eq><span></span>%s<span class=n>(%s)</span></div>" % (mathconv.to_mathml(x["tex"], True), x["num"]))
+            o.append("<div class=eq><span class=l></span>%s<span class=n>(%s)</span></div>" % (mathconv.to_mathml(x["tex"], True), x["num"]))
         elif t == "code":
             o.append("<pre>%s</pre>" % escape(x["text"]))
         elif t == "fig":
@@ -197,6 +197,7 @@ TEX.update({v: "$\\%s$" % k for k, v in mathconv.GREEK.items() if k not in ("omi
 
 
 def tx(s):
+    s = minus(s)
     s = re.sub(r'"([^"]*)"', r"“\1”", s)
     return "".join(TEX.get(c, c) for c in s)
 

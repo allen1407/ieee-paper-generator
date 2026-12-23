@@ -61,8 +61,14 @@ def inline(s):
     return out
 
 
+def minus(s):
+    """A hyphen in front of a number, as in "-0.3", becomes a minus sign."""
+    return re.sub(r"(?<![\w.\-–—)\]])-(?=\.?\d)", "−", s)
+
+
 def smart(s):
-    """Typographic quotes for the Word and browser output."""
+    """Typographic quotes and minus signs for the Word and browser output."""
+    s = minus(s)
     s = re.sub(r'"([^"]*)"', r"“\1”", s)
     return re.sub(r"(?<=\w)'", "’", s)
 

@@ -160,7 +160,18 @@ def main():
             ax.set_ylim(s["ylim"])
         if "xlim" in s:
             ax.set_xlim(s["xlim"])
-        fig.tight_layout(pad=0.4)
+        for _ in range(2):  # the first pass changes the ticks, the second fits them
+            fig.canvas.draw()
+            fig.tight_layout(pad=0.6)
+        fig.canvas.draw()
+        box = fig.bbox
+        (xa, xb), (ya, yb) = sorted(ax.get_xlim()), sorted(ax.get_ylim())
+        shown = [t for v, t in zip(ax.get_xticks(), ax.get_xticklabels()) if xa <= v <= xb]
+        shown += [t for v, t in zip(ax.get_yticks(), ax.get_yticklabels()) if ya <= v <= yb]
+        for t in shown + [ax.xaxis.label, ax.yaxis.label]:
+            b = t.get_window_extent()
+            if t.get_text() and (b.x0 < 0 or b.y0 < 0 or b.x1 > box.x1 or b.y1 > box.y1):
+                print("WARN: text runs off the figure, shorten it: %r" % t.get_text())
     base = os.path.splitext(a.out)[0]
     fig.savefig(base + ".png", dpi=300)
     fig.savefig(base + ".pdf")
