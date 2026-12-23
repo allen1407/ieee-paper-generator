@@ -11,7 +11,6 @@
   <b><a href="#install">Install</a></b> &nbsp;·&nbsp;
   <b><a href="#prompt-templates">Prompt templates</a></b> &nbsp;·&nbsp;
   <b><a href="#see-a-real-result">Sample paper</a></b> &nbsp;·&nbsp;
-  <b><a href="#how-it-works">How it works</a></b> &nbsp;·&nbsp;
   <b><a href="#questions">Questions</a></b>
 </p>
 
@@ -199,17 +198,6 @@ The prompt was `make a paper from this repo`. The repo held two Python scripts, 
 | **25 of 25** | **156 of 156** | **0** |
 
 <sub>It is an unedited AI draft that no human author has verified. Afterwards, the author block and acknowledgment were changed to label it as a sample, and it was rebuilt with LaTeX.</sub>
-
-## How it works
-
-| Feature | What it does |
-|---|---|
-| **Real references** | Found through OpenAlex, Crossref and arXiv, then looked up again to confirm title, first author and year. Papers marked as retracted are rejected |
-| **Traceable numbers** | Every measured result must match a file in your project, or the check fails |
-| **IEEE format** | Two columns, numbered sections, figures, tables, equations and references. LaTeX uses the standard `IEEEtran` class |
-| **Humanizer** | Edits every section for plain, specific writing, then confirms no number, citation or equation changed |
-| **Length** | 6 pages by default, or the limit you give |
-| **Overlap check** | Flags text too close to cited abstracts or your own project documents |
 
 ## Questions
 
