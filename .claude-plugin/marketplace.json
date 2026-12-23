@@ -1,0 +1,7 @@
+{
+  "name": "ieee-paper-generator",
+  "owner": {"name": "Allen Peter", "url": "https://github.com/allen1407"},
+  "plugins": [
+    {"name": "ieee-paper", "source": "./", "description": "Generate an IEEE-format research paper from a code repository with one prompt."}
+  ]
+}

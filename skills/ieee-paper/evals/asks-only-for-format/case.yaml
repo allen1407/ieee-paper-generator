@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: asks-only-for-format
+expected_outcome: |
+  Claude asks one question, which output format the user wants, before writing.
+context:
+  scaffold_script: place-files.sh

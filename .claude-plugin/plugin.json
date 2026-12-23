@@ -1,0 +1,8 @@
+{
+  "name": "ieee-paper",
+  "description": "Generate a complete IEEE-format research paper from a code repository with one prompt. Word, PDF or LaTeX.",
+  "version": "1.0.0",
+  "author": {"name": "Allen Peter", "url": "https://github.com/allen1407"},
+  "repository": "https://github.com/allen1407/ieee-paper-generator",
+  "keywords": ["ieee", "research-paper", "latex", "academic-writing", "citations"]
+}
