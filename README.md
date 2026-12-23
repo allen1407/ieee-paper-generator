@@ -5,7 +5,6 @@
 <p align="center">
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1b4f8a"></a>
   <img alt="Output: Word, PDF, LaTeX" src="https://img.shields.io/badge/output-Word%20%7C%20PDF%20%7C%20LaTeX-1b4f8a">
-  <a href="https://github.com/allen1407/ieee-paper-generator/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/allen1407/ieee-paper-generator?color=d98324"></a>
 </p>
 
 <p align="center">
@@ -195,18 +194,9 @@ The prompt was `make a paper from this repo`. The repo held two Python scripts, 
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Read the repo] --> B[Record evidence]
-    B --> C[Find references]
-    C --> D[Draft]
-    D --> E[Humanize]
-    E --> F{Checks pass?}
-    F -- no --> D
-    F -- yes --> G[Word, PDF or LaTeX]
-```
+<img src="examples/how-it-works.svg" alt="Read the repo, trace numbers to files, find real references, draft, humanize, check, then deliver. Failed checks send it back to drafting." width="100%">
 
-| | |
+| Feature | What it does |
 |---|---|
 | **Real references** | Found through OpenAlex, Crossref and arXiv, then looked up again to confirm title, first author and year. Papers marked as retracted are rejected |
 | **Traceable numbers** | Every measured result must match a file in your project, or the check fails |
