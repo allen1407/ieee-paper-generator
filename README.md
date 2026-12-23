@@ -202,8 +202,6 @@ The prompt was `make a paper from this repo`. The repo held two Python scripts, 
 
 ## How it works
 
-<img src="examples/how-it-works.svg" alt="Read the repo, trace numbers to files, find real references, draft, humanize, check, then deliver. Failed checks send it back to drafting." width="100%">
-
 | Feature | What it does |
 |---|---|
 | **Real references** | Found through OpenAlex, Crossref and arXiv, then looked up again to confirm title, first author and year. Papers marked as retracted are rejected |
