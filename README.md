@@ -89,8 +89,10 @@ Make an IEEE paper from this repo.
 Format: Word
 Type: conference
 Page limit: 6
-Authors: Asha Rao, Dept. of Computer Science, Example University, Pune, India, asha@example.edu
-Main point: our small model detects leaf disease almost as well as ResNet-50 but runs on a phone
+Authors: Asha Rao, Dept. of Computer Science, Example
+University, Pune, India, asha@example.edu
+Main point: our small model detects leaf disease almost as
+well as ResNet-50 but runs on a phone
 Results are in: results/metrics.json
 Compare against: ResNet-50
 Must mention: the PlantVillage dataset
@@ -106,9 +108,11 @@ Leave out: the unfinished mobile app
 <br>
 
 ```text
-Make an IEEE conference paper from my project in this folder, in Word, 6 pages.
+Make an IEEE conference paper from my project in this folder,
+in Word, 6 pages.
 Authors: [names, department, college, city, email]
-Explain the method clearly and include an architecture diagram.
+Explain the method clearly and include an architecture
+diagram.
 ```
 
 </details>
@@ -118,7 +122,8 @@ Explain the method clearly and include an architecture diagram.
 <br>
 
 ```text
-Write up the results in [results.csv] as a [4]-page IEEE paper in LaTeX.
+Write up the results in [results.csv] as a [4]-page IEEE paper
+in LaTeX.
 The main finding is [finding]. Compare it with [baseline].
 ```
 
@@ -130,7 +135,8 @@ The main finding is [finding]. Compare it with [baseline].
 
 ```text
 Make an IEEE system paper from this repo as a PDF.
-I have no benchmark results, so focus on the architecture, design choices and trade-offs.
+I have no benchmark results, so focus on the architecture,
+design choices and trade-offs.
 ```
 
 </details>
@@ -151,7 +157,8 @@ Focus on work since [2020] and group it by [approach].
 <br>
 
 ```text
-Put [draft.docx] into IEEE format as a PDF. Keep my argument and claims.
+Put [draft.docx] into IEEE format as a PDF. Keep my argument
+and claims.
 Check every reference and tell me which ones you can't find.
 ```
 
@@ -170,7 +177,8 @@ Give me the same paper in LaTeX.
 ```
 
 ```text
-A reviewer said: "[comment]". Revise the paper to address it, using only results we have.
+A reviewer said: "[comment]". Revise the paper to address it,
+using only results we have.
 ```
 
 </details>
