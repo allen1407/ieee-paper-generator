@@ -13,9 +13,9 @@ An AI research paper writer for Claude Code. It turns a code repo into an IEEE-f
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-16794C.svg)](CONTRIBUTING.md)
 [![Good first issues](https://img.shields.io/github/issues/allen1407/ieee-paper-generator/good%20first%20issue?label=good%20first%20issues&color=7057ff)](https://github.com/allen1407/ieee-paper-generator/labels/good%20first%20issue)
 
-[![IEEE Paper Generator promo: one prompt becomes a finished paper with verified references](examples/promo.gif)](examples/promo.mp4)
+[![IEEE Paper Generator promo: one prompt becomes a finished paper with verified references](examples/promo.gif)](examples/fraud-detection-paper.pdf)
 
-<sub>Click the animation for the full-size 24-second video (no sound).</sub>
+<sub>The paper in the animation is a real sample. Click to read it.</sub>
 
 ### [Install it](#try-it-in-two-minutes) · [Read a sample paper](examples/fraud-detection-paper.pdf) · [Pick an issue](https://github.com/allen1407/ieee-paper-generator/labels/good%20first%20issue)
 
