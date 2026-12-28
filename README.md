@@ -3,21 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1b4f8a"></a>
-  <img alt="Output: Word, PDF, LaTeX" src="https://img.shields.io/badge/output-Word%20%7C%20PDF%20%7C%20LaTeX-1b4f8a">
-</p>
-
-<p align="center">
-  <b><a href="#install">Install</a></b> &nbsp;·&nbsp;
-  <b><a href="#prompt-templates">Prompt templates</a></b> &nbsp;·&nbsp;
-  <b><a href="#see-a-real-result">Sample paper</a></b> &nbsp;·&nbsp;
-  <b><a href="#questions">Questions</a></b> &nbsp;·&nbsp;
-  <b><a href="#contribute">Contribute</a></b>
+  <a href="#install"><img src="examples/readme/btn-install.svg" height="44" alt="Install it"></a>
+  <a href="#prompt-templates"><img src="examples/readme/btn-prompt.svg" height="44" alt="Pick a prompt"></a>
+  <a href="#look-inside-a-real-paper"><img src="examples/readme/btn-sample.svg" height="44" alt="Read a sample paper"></a>
 </p>
 
 # IEEE Paper Generator: AI research paper writer for Claude Code
 
 **IEEE Paper Generator is an AI skill for Claude that turns a code repository into an IEEE-format research paper from one prompt.** It reads your project, finds and verifies real references, writes every section and checks the result. If a measured result isn't in your project, it doesn't make one up.
+
+You get **Word, PDF or LaTeX**, in two-column IEEE format. &nbsp;[Questions](#questions) · [Contribute](#contribute) · [MIT license](LICENSE)
 
 ## Install
 
@@ -63,7 +58,101 @@ make a paper from this repo
 
 ## Prompt templates
 
-One line is enough. For more control, copy the template, fill in what you know and **delete the lines you don't need**.
+**What are you starting from?** Click a card to jump to a prompt you can copy.
+
+<p align="center">
+  <a href="#student-project"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/readme/card-student-dark.svg"><img src="examples/readme/card-student-light.svg" width="256" alt="Student project"></picture></a>
+  <a href="#results-in-a-file"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/readme/card-results-dark.svg"><img src="examples/readme/card-results-light.svg" width="256" alt="Results in a file"></picture></a>
+  <a href="#system-with-no-measurements"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/readme/card-system-dark.svg"><img src="examples/readme/card-system-light.svg" width="256" alt="System with no measurements"></picture></a>
+  <a href="#survey-paper"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/readme/card-survey-dark.svg"><img src="examples/readme/card-survey-light.svg" width="256" alt="Survey paper"></picture></a>
+  <a href="#existing-draft"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/readme/card-draft-dark.svg"><img src="examples/readme/card-draft-light.svg" width="256" alt="Existing draft"></picture></a>
+  <a href="#revise-a-paper"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/readme/card-revise-dark.svg"><img src="examples/readme/card-revise-light.svg" width="256" alt="Revise a paper"></picture></a>
+</p>
+
+### Student project
+
+For a course project or final-year report.
+
+```text
+Make an IEEE conference paper from my project in this folder,
+in Word, 6 pages.
+Authors: [names, department, college, city, email]
+Explain the method clearly and include an architecture
+diagram.
+```
+
+<p align="right"><a href="#prompt-templates">↑ All prompts</a></p>
+
+### Results in a file
+
+For when you already have measurements to report.
+
+```text
+Write up the results in [results.csv] as a [4]-page
+IEEE paper in LaTeX.
+The main finding is [finding]. Compare it with [baseline].
+```
+
+<p align="right"><a href="#prompt-templates">↑ All prompts</a></p>
+
+### System with no measurements
+
+For something you built but never benchmarked.
+
+```text
+Make an IEEE system paper from this repo as a PDF.
+I have no benchmark results, so focus on the architecture,
+design choices and trade-offs.
+```
+
+<p align="right"><a href="#prompt-templates">↑ All prompts</a></p>
+
+### Survey paper
+
+For a topic, with no code or data.
+
+```text
+Write a [6]-page IEEE survey paper on [topic] in Word.
+Focus on work since [2020] and group it by [approach].
+```
+
+<p align="right"><a href="#prompt-templates">↑ All prompts</a></p>
+
+### Existing draft
+
+For a paper you've already written.
+
+```text
+Put [draft.docx] into IEEE format as a PDF. Keep my argument
+and claims.
+Check every reference and tell me which ones you can't find.
+```
+
+<p align="right"><a href="#prompt-templates">↑ All prompts</a></p>
+
+### Revise a paper
+
+For changing a paper it already made. Use any of these:
+
+```text
+Shorten the paper to [4] pages without losing the main
+result.
+```
+
+```text
+Give me the same paper in LaTeX.
+```
+
+```text
+A reviewer said: "[comment]". Revise the paper to address it,
+using only results we have.
+```
+
+<p align="right"><a href="#prompt-templates">↑ All prompts</a></p>
+
+### Full control
+
+Copy this, fill in what you know and **delete the lines you don't need**.
 
 ```text
 Make an IEEE paper from this repo.
@@ -103,102 +192,62 @@ Leave out: the unfinished mobile app
 
 </details>
 
-**Pick the one that fits you:**
-
-<details>
-<summary>🎓 <b>Student project or final-year report</b></summary>
-<br>
-
-```text
-Make an IEEE conference paper from my project in this folder,
-in Word, 6 pages.
-Authors: [names, department, college, city, email]
-Explain the method clearly and include an architecture
-diagram.
-```
-
-</details>
-
-<details>
-<summary>📊 <b>I have results in a file</b></summary>
-<br>
-
-```text
-Write up the results in [results.csv] as a [4]-page IEEE paper
-in LaTeX.
-The main finding is [finding]. Compare it with [baseline].
-```
-
-</details>
-
-<details>
-<summary>🛠️ <b>I built a system but never measured it</b></summary>
-<br>
-
-```text
-Make an IEEE system paper from this repo as a PDF.
-I have no benchmark results, so focus on the architecture,
-design choices and trade-offs.
-```
-
-</details>
-
-<details>
-<summary>📚 <b>Survey paper, no code</b></summary>
-<br>
-
-```text
-Write a [6]-page IEEE survey paper on [topic] in Word.
-Focus on work since [2020] and group it by [approach].
-```
-
-</details>
-
-<details>
-<summary>✏️ <b>I already have a draft</b></summary>
-<br>
-
-```text
-Put [draft.docx] into IEEE format as a PDF. Keep my argument
-and claims.
-Check every reference and tell me which ones you can't find.
-```
-
-</details>
-
-<details>
-<summary>🔁 <b>Change a paper it already made</b></summary>
-<br>
-
-```text
-Shorten the paper to [4] pages without losing the main result.
-```
-
-```text
-Give me the same paper in LaTeX.
-```
-
-```text
-A reviewer said: "[comment]". Revise the paper to address it,
-using only results we have.
-```
-
-</details>
-
 > [!TIP]
 > The best thing you can give it is a results file. Even a small `results.csv` or a saved log makes a stronger paper than a long prompt.
 
-## See a real result
+## Look inside a real paper
 
 [![Three pages of a sample IEEE paper made by the skill](examples/preview.png)](examples/fraud-detection-paper.pdf)
-
-<p align="center"><b><a href="examples/fraud-detection-paper.pdf">Read the full 5-page sample (PDF)</a></b></p>
 
 The prompt was `make a paper from this repo`. The repo held two Python scripts, the data and saved predictions, with no README and no written results. The skill scored the predictions, ran the missing experiments and wrote the paper in about 27 minutes.
 
 | References verified | Numbers traced to files | Failed checks |
 |:---:|:---:|:---:|
 | **25 of 25** | **156 of 156** | **0** |
+
+**Open a page to read it:**
+
+<details>
+<summary><b>Page 1: title, abstract and introduction</b></summary>
+<br>
+
+The abstract gives the finding with its numbers, and the introduction lists the contributions.
+
+<a href="examples/fraud-detection-paper.pdf"><img src="examples/readme/page-1.png" alt="Page 1: title, abstract and introduction of the sample paper" width="100%"></a>
+
+</details>
+
+<details>
+<summary><b>Page 2: method diagram, equation and setup tables</b></summary>
+<br>
+
+It drew the diagram and typeset the equation and both tables.
+
+<a href="examples/fraud-detection-paper.pdf"><img src="examples/readme/page-2.png" alt="Page 2: method diagram, equation and setup tables of the sample paper" width="100%"></a>
+
+</details>
+
+<details>
+<summary><b>Page 3: results charts</b></summary>
+<br>
+
+Two charts, and text that explains what they show.
+
+<a href="examples/fraud-detection-paper.pdf"><img src="examples/readme/page-3.png" alt="Page 3: results charts of the sample paper" width="100%"></a>
+
+</details>
+
+<details>
+<summary><b>Page 4: result tables, limitations and conclusion</b></summary>
+<br>
+
+It includes confidence intervals and a section on what the study can't show.
+
+<a href="examples/fraud-detection-paper.pdf"><img src="examples/readme/page-4.png" alt="Page 4: result tables, limitations and conclusion of the sample paper" width="100%"></a>
+
+</details>
+
+**[Read all 5 pages as a PDF](examples/fraud-detection-paper.pdf)**, including the 25 references.
 
 <sub>It is an unedited AI draft that no human author has verified. Afterwards, the author block and acknowledgment were changed to label it as a sample, and it was rebuilt with LaTeX.</sub>
 
