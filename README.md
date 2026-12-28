@@ -80,7 +80,7 @@ It asks whether you want Word, PDF or LaTeX, then gets to work. Installing takes
 <summary><b>Using the Claude app, or installing by hand?</b></summary>
 <br>
 
-- **Claude apps:** download [`ieee-paper.skill`](dist/ieee-paper.skill) and upload it where you manage your skills.
+- **Claude apps:** download [`ieee-paper.skill`](https://github.com/allen1407/ieee-paper-generator/releases/latest/download/ieee-paper.skill) and upload it where you manage your skills.
 - **By hand:** copy the `skills/ieee-paper` folder into `~/.claude/skills/`.
 
 </details>
