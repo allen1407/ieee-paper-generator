@@ -11,7 +11,8 @@
   <b><a href="#install">Install</a></b> &nbsp;·&nbsp;
   <b><a href="#prompt-templates">Prompt templates</a></b> &nbsp;·&nbsp;
   <b><a href="#see-a-real-result">Sample paper</a></b> &nbsp;·&nbsp;
-  <b><a href="#questions">Questions</a></b>
+  <b><a href="#questions">Questions</a></b> &nbsp;·&nbsp;
+  <b><a href="#contribute">Contribute</a></b>
 </p>
 
 **IEEE Paper Generator is an AI skill for Claude that turns a code repository into an IEEE-format research paper from one prompt.** It reads your project, finds and verifies real references, writes every section and checks the result. If a measured result isn't in your project, it doesn't make one up.
@@ -246,6 +247,14 @@ skills/ieee-paper/
 ```
 
 </details>
+
+## Contribute
+
+Help is welcome, and much of it needs no coding: open a file in Word or Overleaf, try the skill on your own project, or test it on Windows.
+
+- **New here?** Pick a [good first issue](https://github.com/allen1407/ieee-paper-generator/labels/good%20first%20issue).
+- **Know some Python?** See [help wanted](https://github.com/allen1407/ieee-paper-generator/labels/help%20wanted).
+- **Setup and rules** are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

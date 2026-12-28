@@ -1,0 +1,30 @@
+name: Report a problem
+description: Something broke, or the paper came out wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Please remove private details first.
+    validations:
+      required: true
+  - type: input
+    id: prompt
+    attributes:
+      label: What prompt did you use?
+      placeholder: make a paper from this repo
+  - type: dropdown
+    id: format
+    attributes:
+      label: Output format
+      options: [Word, PDF, LaTeX, Not sure]
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11, Python 3.12, Claude Code
+  - type: textarea
+    id: extra
+    attributes:
+      label: Error message or screenshot
