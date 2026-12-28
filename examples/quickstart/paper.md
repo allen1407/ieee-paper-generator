@@ -10,7 +10,7 @@
 ---
 
 ## Abstract
-This is sample text for contributors, not a research paper. It holds one of each main element, so a change to the scripts can be checked in Word, PDF and LaTeX without running the whole skill.
+This is sample text for contributors, not a research paper. It has text, an equation, a table and lists, so a change to the scripts can be checked in Word, PDF and LaTeX without running the whole skill.
 
 ## Introduction {#sec:intro}
 This paragraph has *italic*, **bold** and `code` text, and inline math such as $x_i^2$. It points to @tab:sample, @eq:mean and @sec:list. The numbers are made up for layout testing.

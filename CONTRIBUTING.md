@@ -13,7 +13,7 @@ Thanks for helping. You don't need to be a programmer: testing a file in Word or
 
 ## Try it without running the whole skill
 
-`examples/quickstart/paper.md` is a one-page test file with one of each main element. You need Python 3.8 or newer. Word and LaTeX files need nothing else; PDF needs a LaTeX engine or Chrome, Edge or Chromium.
+`examples/quickstart/paper.md` is a one-page test file with text, an equation, a table and lists. You need Python 3.8 or newer. Word and LaTeX files need nothing else; PDF needs a LaTeX engine or Chrome, Edge or Chromium.
 
 ```bash
 git clone https://github.com/allen1407/ieee-paper-generator.git
