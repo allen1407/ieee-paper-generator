@@ -15,6 +15,8 @@
   <b><a href="#contribute">Contribute</a></b>
 </p>
 
+# IEEE Paper Generator: AI research paper writer for Claude Code
+
 **IEEE Paper Generator is an AI skill for Claude that turns a code repository into an IEEE-format research paper from one prompt.** It reads your project, finds and verifies real references, writes every section and checks the result. If a measured result isn't in your project, it doesn't make one up.
 
 ## Install
@@ -207,6 +209,21 @@ The prompt was `make a paper from this repo`. The repo held two Python scripts, 
 <br>
 
 It is built not to. Measured numbers must trace to a file in your project or to something it actually ran, and it tells you which experiments it added. With no results, it writes a system paper, survey or proposal instead.
+
+</details>
+
+<details>
+<summary><b>Can it convert my Word paper to IEEE format?</b></summary>
+<br>
+
+Yes, it is designed for that too. Put your draft in the folder and ask:
+
+```text
+Put [draft.docx] into IEEE format in Word. Keep my argument
+and claims.
+```
+
+It keeps your claims, looks up your references, and tells you about any it can't find. It also edits the wording, so compare the result with your original.
 
 </details>
 
